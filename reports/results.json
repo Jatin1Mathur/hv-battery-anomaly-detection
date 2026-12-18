@@ -1,0 +1,2001 @@
+{
+  "config": {
+    "sessions": 120,
+    "train": 48,
+    "train_normal": 24,
+    "val": 24,
+    "test": 48,
+    "stride_s": 5,
+    "debounce": 2,
+    "merge_s": 60
+  },
+  "detectors": {
+    "robust_z": {
+      "name": "Robust z-score (MAD)",
+      "thresholds": {
+        "cell": 10.58839507055661,
+        "temp": 5.762511139374785,
+        "iso": 3.748826856615684
+      },
+      "normal_level": {
+        "cell": 1.1676716604837494,
+        "temp": 0.7021912037956434,
+        "iso": 0.7756647194859898
+      },
+      "validation": {
+        "fault_events": 12,
+        "detected": 11,
+        "detection_rate": 0.9166666666666666,
+        "false_alarms": 5,
+        "normal_hours": 4.67,
+        "false_alarms_per_hour": 1.0714285714285714,
+        "median_delay_s": 17.950026025967645,
+        "by_fault": {
+          "internal_short": {
+            "events": 2,
+            "detected": 1,
+            "median_delay_s": 729.2983640627037
+          },
+          "contact_resistance": {
+            "events": 2,
+            "detected": 2,
+            "median_delay_s": 9.636930710574035
+          },
+          "voltage_sensor_drift": {
+            "events": 2,
+            "detected": 2,
+            "median_delay_s": 161.8402122026142
+          },
+          "stuck_voltage_sensor": {
+            "events": 2,
+            "detected": 2,
+            "median_delay_s": 11.36989349202753
+          },
+          "cooling_fault": {
+            "events": 2,
+            "detected": 2,
+            "median_delay_s": 18.50226325810536
+          },
+          "insulation_fault": {
+            "events": 2,
+            "detected": 2,
+            "median_delay_s": 21.334182828791768
+          }
+        }
+      },
+      "test": {
+        "fault_events": 24,
+        "detected": 21,
+        "detection_rate": 0.875,
+        "false_alarms": 11,
+        "normal_hours": 9.93,
+        "false_alarms_per_hour": 1.1072277366140082,
+        "median_delay_s": 16.440977490001956,
+        "by_fault": {
+          "internal_short": {
+            "events": 4,
+            "detected": 1,
+            "median_delay_s": 425.7932454145642
+          },
+          "contact_resistance": {
+            "events": 4,
+            "detected": 4,
+            "median_delay_s": 11.894416310538588
+          },
+          "voltage_sensor_drift": {
+            "events": 4,
+            "detected": 4,
+            "median_delay_s": 167.57369397068527
+          },
+          "stuck_voltage_sensor": {
+            "events": 4,
+            "detected": 4,
+            "median_delay_s": 10.075376004509394
+          },
+          "cooling_fault": {
+            "events": 4,
+            "detected": 4,
+            "median_delay_s": 27.32014585219963
+          },
+          "insulation_fault": {
+            "events": 4,
+            "detected": 4,
+            "median_delay_s": 20.843122659708115
+          }
+        }
+      },
+      "test_sessions": [
+        {
+          "session": 72,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 73,
+          "fault_kind": "cooling_fault",
+          "detected": true,
+          "delay_s": 38.760008522046746,
+          "false_alarms": 0,
+          "normal_hours": 0.12916666666666668
+        },
+        {
+          "session": 74,
+          "fault_kind": "stuck_voltage_sensor",
+          "detected": true,
+          "delay_s": 8.44152189718443,
+          "false_alarms": 1,
+          "normal_hours": 0.1986111111111111
+        },
+        {
+          "session": 75,
+          "fault_kind": "voltage_sensor_drift",
+          "detected": true,
+          "delay_s": 121.44066280927245,
+          "false_alarms": 1,
+          "normal_hours": 0.1736111111111111
+        },
+        {
+          "session": 76,
+          "fault_kind": "stuck_voltage_sensor",
+          "detected": true,
+          "delay_s": 6.890132337433556,
+          "false_alarms": 1,
+          "normal_hours": 0.10972222222222222
+        },
+        {
+          "session": 77,
+          "fault_kind": "insulation_fault",
+          "detected": true,
+          "delay_s": 62.70727263553749,
+          "false_alarms": 0,
+          "normal_hours": 0.0375
+        },
+        {
+          "session": 78,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 79,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 80,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 81,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 1,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 82,
+          "fault_kind": "cooling_fault",
+          "detected": true,
+          "delay_s": 14.005744074348513,
+          "false_alarms": 0,
+          "normal_hours": 0.044444444444444446
+        },
+        {
+          "session": 83,
+          "fault_kind": "voltage_sensor_drift",
+          "detected": true,
+          "delay_s": 150.43446826810873,
+          "false_alarms": 0,
+          "normal_hours": 0.18611111111111112
+        },
+        {
+          "session": 84,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 85,
+          "fault_kind": "internal_short",
+          "detected": true,
+          "delay_s": 425.7932454145642,
+          "false_alarms": 0,
+          "normal_hours": 0.08333333333333333
+        },
+        {
+          "session": 86,
+          "fault_kind": "insulation_fault",
+          "detected": true,
+          "delay_s": 13.406448787762827,
+          "false_alarms": 1,
+          "normal_hours": 0.06527777777777778
+        },
+        {
+          "session": 87,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 88,
+          "fault_kind": "internal_short",
+          "detected": false,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.1125
+        },
+        {
+          "session": 89,
+          "fault_kind": "voltage_sensor_drift",
+          "detected": true,
+          "delay_s": 245.20483185265323,
+          "false_alarms": 0,
+          "normal_hours": 0.1986111111111111
+        },
+        {
+          "session": 90,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 91,
+          "fault_kind": "internal_short",
+          "detected": false,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.11527777777777778
+        },
+        {
+          "session": 92,
+          "fault_kind": "insulation_fault",
+          "detected": true,
+          "delay_s": 16.440977490001956,
+          "false_alarms": 0,
+          "normal_hours": 0.19027777777777777
+        },
+        {
+          "session": 93,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 94,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 95,
+          "fault_kind": "cooling_fault",
+          "detected": true,
+          "delay_s": 15.880283182352514,
+          "false_alarms": 0,
+          "normal_hours": 0.19583333333333333
+        },
+        {
+          "session": 96,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 1,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 97,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 98,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 99,
+          "fault_kind": "contact_resistance",
+          "detected": true,
+          "delay_s": 13.2844417047761,
+          "false_alarms": 0,
+          "normal_hours": 0.125
+        },
+        {
+          "session": 100,
+          "fault_kind": "contact_resistance",
+          "detected": true,
+          "delay_s": 7.462767793252397,
+          "false_alarms": 0,
+          "normal_hours": 0.06111111111111111
+        },
+        {
+          "session": 101,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 1,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 102,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 103,
+          "fault_kind": "insulation_fault",
+          "detected": true,
+          "delay_s": 25.245267829414274,
+          "false_alarms": 0,
+          "normal_hours": 0.15694444444444444
+        },
+        {
+          "session": 104,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 1,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 105,
+          "fault_kind": "voltage_sensor_drift",
+          "detected": true,
+          "delay_s": 184.7129196732618,
+          "false_alarms": 1,
+          "normal_hours": 0.09027777777777778
+        },
+        {
+          "session": 106,
+          "fault_kind": "internal_short",
+          "detected": false,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.1625
+        },
+        {
+          "session": 107,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 108,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 109,
+          "fault_kind": "contact_resistance",
+          "detected": true,
+          "delay_s": 10.504390916301077,
+          "false_alarms": 1,
+          "normal_hours": 0.16111111111111112
+        },
+        {
+          "session": 110,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 1,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 111,
+          "fault_kind": "stuck_voltage_sensor",
+          "detected": true,
+          "delay_s": 11.74537257634438,
+          "false_alarms": 0,
+          "normal_hours": 0.13055555555555556
+        },
+        {
+          "session": 112,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 113,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 114,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 115,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 116,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 117,
+          "fault_kind": "cooling_fault",
+          "detected": true,
+          "delay_s": 48.51027196220184,
+          "false_alarms": 0,
+          "normal_hours": 0.16111111111111112
+        },
+        {
+          "session": 118,
+          "fault_kind": "contact_resistance",
+          "detected": true,
+          "delay_s": 35.8505425923413,
+          "false_alarms": 0,
+          "normal_hours": 0.14027777777777778
+        },
+        {
+          "session": 119,
+          "fault_kind": "stuck_voltage_sensor",
+          "detected": true,
+          "delay_s": 11.709230111834358,
+          "false_alarms": 0,
+          "normal_hours": 0.10555555555555556
+        }
+      ],
+      "operating_curve": [
+        {
+          "threshold_factor": 0.1,
+          "detection_rate": 0.75,
+          "false_alarms_per_hour": 1704.5267719837832
+        },
+        {
+          "threshold_factor": 0.11244372275696025,
+          "detection_rate": 0.7916666666666666,
+          "false_alarms_per_hour": 1698.084719698029
+        },
+        {
+          "threshold_factor": 0.12643590787444142,
+          "detection_rate": 0.7916666666666666,
+          "false_alarms_per_hour": 1662.1501467915562
+        },
+        {
+          "threshold_factor": 0.14216924171558257,
+          "detection_rate": 0.7916666666666666,
+          "false_alarms_per_hour": 1614.9419823850133
+        },
+        {
+          "threshold_factor": 0.15986038800034236,
+          "detection_rate": 0.7916666666666666,
+          "false_alarms_per_hour": 1533.4097581434364
+        },
+        {
+          "threshold_factor": 0.17975297148130592,
+          "detection_rate": 0.8333333333333334,
+          "false_alarms_per_hour": 1422.6869844820355
+        },
+        {
+          "threshold_factor": 0.20212093289983746,
+          "detection_rate": 0.8333333333333334,
+          "false_alarms_per_hour": 1271.600726967706
+        },
+        {
+          "threshold_factor": 0.2272723014236749,
+          "detection_rate": 0.8333333333333334,
+          "false_alarms_per_hour": 1118.0986998462183
+        },
+        {
+          "threshold_factor": 0.2555534365162,
+          "detection_rate": 0.8333333333333334,
+          "false_alarms_per_hour": 954.430308961275
+        },
+        {
+          "threshold_factor": 0.28735379765216046,
+          "detection_rate": 0.8333333333333334,
+          "false_alarms_per_hour": 795.895428491542
+        },
+        {
+          "threshold_factor": 0.3231113075635918,
+          "detection_rate": 0.8333333333333334,
+          "false_alarms_per_hour": 639.675660562002
+        },
+        {
+          "threshold_factor": 0.36331838287319435,
+          "detection_rate": 0.875,
+          "false_alarms_per_hour": 489.99860198518104
+        },
+        {
+          "threshold_factor": 0.408528715163006,
+          "detection_rate": 0.875,
+          "false_alarms_per_hour": 355.62141758702643
+        },
+        {
+          "threshold_factor": 0.45936489586046236,
+          "detection_rate": 0.875,
+          "false_alarms_per_hour": 232.71913882287154
+        },
+        {
+          "threshold_factor": 0.5165269899441374,
+          "detection_rate": 0.8333333333333334,
+          "false_alarms_per_hour": 145.55011883125962
+        },
+        {
+          "threshold_factor": 0.5808021765376579,
+          "detection_rate": 0.875,
+          "false_alarms_per_hour": 82.63945197819098
+        },
+        {
+          "threshold_factor": 0.6530755891523948,
+          "detection_rate": 0.875,
+          "false_alarms_per_hour": 43.18188172794632
+        },
+        {
+          "threshold_factor": 0.7343425048599037,
+          "detection_rate": 0.875,
+          "false_alarms_per_hour": 21.339298196560886
+        },
+        {
+          "threshold_factor": 0.8257220502511875,
+          "detection_rate": 0.875,
+          "false_alarms_per_hour": 9.864392562561164
+        },
+        {
+          "threshold_factor": 0.9284726129275331,
+          "detection_rate": 0.875,
+          "false_alarms_per_hour": 3.3216832098420244
+        },
+        {
+          "threshold_factor": 1.0,
+          "detection_rate": 0.875,
+          "false_alarms_per_hour": 1.1072277366140082
+        },
+        {
+          "threshold_factor": 1.04400917075454,
+          "detection_rate": 0.875,
+          "false_alarms_per_hour": 1.0065706696490984
+        },
+        {
+          "threshold_factor": 1.1739227775204752,
+          "detection_rate": 0.875,
+          "false_alarms_per_hour": 0.3019712008947295
+        },
+        {
+          "threshold_factor": 1.3200024733359301,
+          "detection_rate": 0.8333333333333334,
+          "false_alarms_per_hour": 0.20131413392981967
+        },
+        {
+          "threshold_factor": 1.4842599215028713,
+          "detection_rate": 0.7916666666666666,
+          "false_alarms_per_hour": 0.0
+        },
+        {
+          "threshold_factor": 1.668957111127365,
+          "detection_rate": 0.75,
+          "false_alarms_per_hour": 0.0
+        },
+        {
+          "threshold_factor": 1.876637506968627,
+          "detection_rate": 0.75,
+          "false_alarms_per_hour": 0.0
+        },
+        {
+          "threshold_factor": 2.1101610754889344,
+          "detection_rate": 0.7083333333333334,
+          "false_alarms_per_hour": 0.0
+        },
+        {
+          "threshold_factor": 2.3727436694480675,
+          "detection_rate": 0.7083333333333334,
+          "false_alarms_per_hour": 0.0
+        },
+        {
+          "threshold_factor": 2.66800131340751,
+          "detection_rate": 0.7083333333333334,
+          "false_alarms_per_hour": 0.0
+        },
+        {
+          "threshold_factor": 3.0,
+          "detection_rate": 0.7083333333333334,
+          "false_alarms_per_hour": 0.0
+        }
+      ],
+      "seconds": 1.6
+    },
+    "isolation_forest": {
+      "name": "Isolation Forest",
+      "thresholds": {
+        "cell": 0.7304684781407935,
+        "temp": 0.7530452313095332,
+        "iso": 0.7369973637010087
+      },
+      "normal_level": {
+        "cell": 0.3912368115015611,
+        "temp": 0.4198453975424976,
+        "iso": 0.436220439572997
+      },
+      "validation": {
+        "fault_events": 12,
+        "detected": 7,
+        "detection_rate": 0.5833333333333334,
+        "false_alarms": 5,
+        "normal_hours": 4.67,
+        "false_alarms_per_hour": 1.0714285714285714,
+        "median_delay_s": 17.950026025967645,
+        "by_fault": {
+          "internal_short": {
+            "events": 2,
+            "detected": 0,
+            "median_delay_s": null
+          },
+          "contact_resistance": {
+            "events": 2,
+            "detected": 1,
+            "median_delay_s": 492.030436616504
+          },
+          "voltage_sensor_drift": {
+            "events": 2,
+            "detected": 0,
+            "median_delay_s": null
+          },
+          "stuck_voltage_sensor": {
+            "events": 2,
+            "detected": 2,
+            "median_delay_s": 26.36989349202753
+          },
+          "cooling_fault": {
+            "events": 2,
+            "detected": 2,
+            "median_delay_s": 16.00226325810536
+          },
+          "insulation_fault": {
+            "events": 2,
+            "detected": 2,
+            "median_delay_s": 21.334182828791768
+          }
+        }
+      },
+      "test": {
+        "fault_events": 24,
+        "detected": 18,
+        "detection_rate": 0.75,
+        "false_alarms": 18,
+        "normal_hours": 9.93,
+        "false_alarms_per_hour": 1.811827205368377,
+        "median_delay_s": 26.354017811333335,
+        "by_fault": {
+          "internal_short": {
+            "events": 4,
+            "detected": 1,
+            "median_delay_s": 365.7932454145642
+          },
+          "contact_resistance": {
+            "events": 4,
+            "detected": 2,
+            "median_delay_s": 65.37360474901425
+          },
+          "voltage_sensor_drift": {
+            "events": 4,
+            "detected": 3,
+            "median_delay_s": 179.7129196732618
+          },
+          "stuck_voltage_sensor": {
+            "events": 4,
+            "detected": 4,
+            "median_delay_s": 11.799681224633957
+          },
+          "cooling_fault": {
+            "events": 4,
+            "detected": 4,
+            "median_delay_s": 39.82014585219963
+          },
+          "insulation_fault": {
+            "events": 4,
+            "detected": 4,
+            "median_delay_s": 19.32585830858855
+          }
+        }
+      },
+      "test_sessions": [
+        {
+          "session": 72,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 73,
+          "fault_kind": "cooling_fault",
+          "detected": true,
+          "delay_s": 68.76000852204675,
+          "false_alarms": 0,
+          "normal_hours": 0.12916666666666668
+        },
+        {
+          "session": 74,
+          "fault_kind": "stuck_voltage_sensor",
+          "detected": true,
+          "delay_s": 8.44152189718443,
+          "false_alarms": 1,
+          "normal_hours": 0.1986111111111111
+        },
+        {
+          "session": 75,
+          "fault_kind": "voltage_sensor_drift",
+          "detected": true,
+          "delay_s": 351.44066280927245,
+          "false_alarms": 0,
+          "normal_hours": 0.1736111111111111
+        },
+        {
+          "session": 76,
+          "fault_kind": "stuck_voltage_sensor",
+          "detected": true,
+          "delay_s": 11.890132337433556,
+          "false_alarms": 0,
+          "normal_hours": 0.10972222222222222
+        },
+        {
+          "session": 77,
+          "fault_kind": "insulation_fault",
+          "detected": true,
+          "delay_s": 62.70727263553749,
+          "false_alarms": 0,
+          "normal_hours": 0.0375
+        },
+        {
+          "session": 78,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 79,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 80,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 81,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 1,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 82,
+          "fault_kind": "cooling_fault",
+          "detected": true,
+          "delay_s": 9.005744074348513,
+          "false_alarms": 0,
+          "normal_hours": 0.044444444444444446
+        },
+        {
+          "session": 83,
+          "fault_kind": "voltage_sensor_drift",
+          "detected": true,
+          "delay_s": 175.43446826810873,
+          "false_alarms": 0,
+          "normal_hours": 0.18611111111111112
+        },
+        {
+          "session": 84,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 85,
+          "fault_kind": "internal_short",
+          "detected": true,
+          "delay_s": 365.7932454145642,
+          "false_alarms": 0,
+          "normal_hours": 0.08333333333333333
+        },
+        {
+          "session": 86,
+          "fault_kind": "insulation_fault",
+          "detected": true,
+          "delay_s": 13.406448787762827,
+          "false_alarms": 1,
+          "normal_hours": 0.06527777777777778
+        },
+        {
+          "session": 87,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 88,
+          "fault_kind": "internal_short",
+          "detected": false,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.1125
+        },
+        {
+          "session": 89,
+          "fault_kind": "voltage_sensor_drift",
+          "detected": false,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.1986111111111111
+        },
+        {
+          "session": 90,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 91,
+          "fault_kind": "internal_short",
+          "detected": false,
+          "delay_s": null,
+          "false_alarms": 1,
+          "normal_hours": 0.11527777777777778
+        },
+        {
+          "session": 92,
+          "fault_kind": "insulation_fault",
+          "detected": true,
+          "delay_s": 11.440977490001956,
+          "false_alarms": 0,
+          "normal_hours": 0.19027777777777777
+        },
+        {
+          "session": 93,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 94,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 95,
+          "fault_kind": "cooling_fault",
+          "detected": true,
+          "delay_s": 10.880283182352514,
+          "false_alarms": 0,
+          "normal_hours": 0.19583333333333333
+        },
+        {
+          "session": 96,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 97,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 98,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 99,
+          "fault_kind": "contact_resistance",
+          "detected": true,
+          "delay_s": 103.2844417047761,
+          "false_alarms": 0,
+          "normal_hours": 0.125
+        },
+        {
+          "session": 100,
+          "fault_kind": "contact_resistance",
+          "detected": true,
+          "delay_s": 27.462767793252397,
+          "false_alarms": 3,
+          "normal_hours": 0.06111111111111111
+        },
+        {
+          "session": 101,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 102,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 103,
+          "fault_kind": "insulation_fault",
+          "detected": true,
+          "delay_s": 25.245267829414274,
+          "false_alarms": 0,
+          "normal_hours": 0.15694444444444444
+        },
+        {
+          "session": 104,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 1,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 105,
+          "fault_kind": "voltage_sensor_drift",
+          "detected": true,
+          "delay_s": 179.7129196732618,
+          "false_alarms": 0,
+          "normal_hours": 0.09027777777777778
+        },
+        {
+          "session": 106,
+          "fault_kind": "internal_short",
+          "detected": false,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.1625
+        },
+        {
+          "session": 107,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 1,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 108,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 109,
+          "fault_kind": "contact_resistance",
+          "detected": false,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.16111111111111112
+        },
+        {
+          "session": 110,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 1,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 111,
+          "fault_kind": "stuck_voltage_sensor",
+          "detected": true,
+          "delay_s": 16.74537257634438,
+          "false_alarms": 0,
+          "normal_hours": 0.13055555555555556
+        },
+        {
+          "session": 112,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 113,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 5,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 114,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 115,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 116,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 2,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 117,
+          "fault_kind": "cooling_fault",
+          "detected": true,
+          "delay_s": 93.51027196220184,
+          "false_alarms": 1,
+          "normal_hours": 0.16111111111111112
+        },
+        {
+          "session": 118,
+          "fault_kind": "contact_resistance",
+          "detected": false,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.14027777777777778
+        },
+        {
+          "session": 119,
+          "fault_kind": "stuck_voltage_sensor",
+          "detected": true,
+          "delay_s": 11.709230111834358,
+          "false_alarms": 0,
+          "normal_hours": 0.10555555555555556
+        }
+      ],
+      "operating_curve": [
+        {
+          "threshold_factor": 0.1,
+          "detection_rate": 0.7083333333333334,
+          "false_alarms_per_hour": 1555.3529987417867
+        },
+        {
+          "threshold_factor": 0.11244372275696025,
+          "detection_rate": 0.7083333333333334,
+          "false_alarms_per_hour": 1552.5346008667693
+        },
+        {
+          "threshold_factor": 0.12643590787444142,
+          "detection_rate": 0.7083333333333334,
+          "false_alarms_per_hour": 1546.3945197819098
+        },
+        {
+          "threshold_factor": 0.14216924171558257,
+          "detection_rate": 0.7916666666666666,
+          "false_alarms_per_hour": 1539.7511533622258
+        },
+        {
+          "threshold_factor": 0.15986038800034236,
+          "detection_rate": 0.7916666666666666,
+          "false_alarms_per_hour": 1543.5761219068922
+        },
+        {
+          "threshold_factor": 0.17975297148130592,
+          "detection_rate": 0.7916666666666666,
+          "false_alarms_per_hour": 1534.8189570809452
+        },
+        {
+          "threshold_factor": 0.20212093289983746,
+          "detection_rate": 0.7916666666666666,
+          "false_alarms_per_hour": 1517.203970362086
+        },
+        {
+          "threshold_factor": 0.2272723014236749,
+          "detection_rate": 0.8333333333333334,
+          "false_alarms_per_hour": 1490.9324758842445
+        },
+        {
+          "threshold_factor": 0.2555534365162,
+          "detection_rate": 0.8333333333333334,
+          "false_alarms_per_hour": 1438.0875157276669
+        },
+        {
+          "threshold_factor": 0.28735379765216046,
+          "detection_rate": 0.8333333333333334,
+          "false_alarms_per_hour": 1373.5663358031595
+        },
+        {
+          "threshold_factor": 0.3231113075635918,
+          "detection_rate": 0.8333333333333334,
+          "false_alarms_per_hour": 1296.161051307144
+        },
+        {
+          "threshold_factor": 0.36331838287319435,
+          "detection_rate": 0.8333333333333334,
+          "false_alarms_per_hour": 1212.7163427932337
+        },
+        {
+          "threshold_factor": 0.408528715163006,
+          "detection_rate": 0.7916666666666666,
+          "false_alarms_per_hour": 1078.439815462044
+        },
+        {
+          "threshold_factor": 0.45936489586046236,
+          "detection_rate": 0.875,
+          "false_alarms_per_hour": 909.0339717601007
+        },
+        {
+          "threshold_factor": 0.5165269899441374,
+          "detection_rate": 0.875,
+          "false_alarms_per_hour": 731.7768768348944
+        },
+        {
+          "threshold_factor": 0.5808021765376579,
+          "detection_rate": 0.9166666666666666,
+          "false_alarms_per_hour": 549.4869285614428
+        },
+        {
+          "threshold_factor": 0.6530755891523948,
+          "detection_rate": 0.875,
+          "false_alarms_per_hour": 353.40696211379844
+        },
+        {
+          "threshold_factor": 0.7343425048599037,
+          "detection_rate": 0.8333333333333334,
+          "false_alarms_per_hour": 173.1301551796449
+        },
+        {
+          "threshold_factor": 0.8257220502511875,
+          "detection_rate": 0.8333333333333334,
+          "false_alarms_per_hour": 56.971899902138965
+        },
+        {
+          "threshold_factor": 0.9284726129275331,
+          "detection_rate": 0.7916666666666666,
+          "false_alarms_per_hour": 9.361107227736614
+        },
+        {
+          "threshold_factor": 1.0,
+          "detection_rate": 0.75,
+          "false_alarms_per_hour": 1.811827205368377
+        },
+        {
+          "threshold_factor": 1.04400917075454,
+          "detection_rate": 0.4583333333333333,
+          "false_alarms_per_hour": 0.0
+        },
+        {
+          "threshold_factor": 1.1739227775204752,
+          "detection_rate": 0.125,
+          "false_alarms_per_hour": 0.0
+        },
+        {
+          "threshold_factor": 1.3200024733359301,
+          "detection_rate": 0.0,
+          "false_alarms_per_hour": 0.0
+        },
+        {
+          "threshold_factor": 1.4842599215028713,
+          "detection_rate": 0.0,
+          "false_alarms_per_hour": 0.0
+        },
+        {
+          "threshold_factor": 1.668957111127365,
+          "detection_rate": 0.0,
+          "false_alarms_per_hour": 0.0
+        },
+        {
+          "threshold_factor": 1.876637506968627,
+          "detection_rate": 0.0,
+          "false_alarms_per_hour": 0.0
+        },
+        {
+          "threshold_factor": 2.1101610754889344,
+          "detection_rate": 0.0,
+          "false_alarms_per_hour": 0.0
+        },
+        {
+          "threshold_factor": 2.3727436694480675,
+          "detection_rate": 0.0,
+          "false_alarms_per_hour": 0.0
+        },
+        {
+          "threshold_factor": 2.66800131340751,
+          "detection_rate": 0.0,
+          "false_alarms_per_hour": 0.0
+        },
+        {
+          "threshold_factor": 3.0,
+          "detection_rate": 0.0,
+          "false_alarms_per_hour": 0.0
+        }
+      ],
+      "seconds": 15.1
+    },
+    "lstm_autoencoder": {
+      "name": "LSTM autoencoder (PyTorch)",
+      "thresholds": {
+        "cell": 5.766657829284669,
+        "temp": 6.415658473968507,
+        "iso": 3.4851312637329106
+      },
+      "normal_level": {
+        "cell": 0.5652939975261688,
+        "temp": 0.24500523507595062,
+        "iso": 0.5854266583919525
+      },
+      "validation": {
+        "fault_events": 12,
+        "detected": 12,
+        "detection_rate": 1.0,
+        "false_alarms": 7,
+        "normal_hours": 4.67,
+        "false_alarms_per_hour": 1.5,
+        "median_delay_s": 26.00226325810536,
+        "by_fault": {
+          "internal_short": {
+            "events": 2,
+            "detected": 2,
+            "median_delay_s": 719.8498625257009
+          },
+          "contact_resistance": {
+            "events": 2,
+            "detected": 2,
+            "median_delay_s": 7.136930710574035
+          },
+          "voltage_sensor_drift": {
+            "events": 2,
+            "detected": 2,
+            "median_delay_s": 161.8402122026142
+          },
+          "stuck_voltage_sensor": {
+            "events": 2,
+            "detected": 2,
+            "median_delay_s": 11.36989349202753
+          },
+          "cooling_fault": {
+            "events": 2,
+            "detected": 2,
+            "median_delay_s": 26.00226325810536
+          },
+          "insulation_fault": {
+            "events": 2,
+            "detected": 2,
+            "median_delay_s": 31.334182828791768
+          }
+        }
+      },
+      "test": {
+        "fault_events": 24,
+        "detected": 21,
+        "detection_rate": 0.875,
+        "false_alarms": 18,
+        "normal_hours": 9.93,
+        "false_alarms_per_hour": 1.811827205368377,
+        "median_delay_s": 24.005744074348513,
+        "by_fault": {
+          "internal_short": {
+            "events": 4,
+            "detected": 1,
+            "median_delay_s": 435.7932454145642
+          },
+          "contact_resistance": {
+            "events": 4,
+            "detected": 4,
+            "median_delay_s": 9.394416310538588
+          },
+          "voltage_sensor_drift": {
+            "events": 4,
+            "detected": 4,
+            "median_delay_s": 167.57369397068527
+          },
+          "stuck_voltage_sensor": {
+            "events": 4,
+            "detected": 4,
+            "median_delay_s": 10.075376004509394
+          },
+          "cooling_fault": {
+            "events": 4,
+            "detected": 4,
+            "median_delay_s": 41.38287629819763
+          },
+          "insulation_fault": {
+            "events": 4,
+            "detected": 4,
+            "median_delay_s": 29.32585830858855
+          }
+        }
+      },
+      "test_sessions": [
+        {
+          "session": 72,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 6,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 73,
+          "fault_kind": "cooling_fault",
+          "detected": true,
+          "delay_s": 58.760008522046746,
+          "false_alarms": 0,
+          "normal_hours": 0.12916666666666668
+        },
+        {
+          "session": 74,
+          "fault_kind": "stuck_voltage_sensor",
+          "detected": true,
+          "delay_s": 8.44152189718443,
+          "false_alarms": 0,
+          "normal_hours": 0.1986111111111111
+        },
+        {
+          "session": 75,
+          "fault_kind": "voltage_sensor_drift",
+          "detected": true,
+          "delay_s": 111.44066280927245,
+          "false_alarms": 0,
+          "normal_hours": 0.1736111111111111
+        },
+        {
+          "session": 76,
+          "fault_kind": "stuck_voltage_sensor",
+          "detected": true,
+          "delay_s": 6.890132337433556,
+          "false_alarms": 1,
+          "normal_hours": 0.10972222222222222
+        },
+        {
+          "session": 77,
+          "fault_kind": "insulation_fault",
+          "detected": true,
+          "delay_s": 67.70727263553749,
+          "false_alarms": 0,
+          "normal_hours": 0.0375
+        },
+        {
+          "session": 78,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 79,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 1,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 80,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 81,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 1,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 82,
+          "fault_kind": "cooling_fault",
+          "detected": true,
+          "delay_s": 24.005744074348513,
+          "false_alarms": 0,
+          "normal_hours": 0.044444444444444446
+        },
+        {
+          "session": 83,
+          "fault_kind": "voltage_sensor_drift",
+          "detected": true,
+          "delay_s": 150.43446826810873,
+          "false_alarms": 0,
+          "normal_hours": 0.18611111111111112
+        },
+        {
+          "session": 84,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 85,
+          "fault_kind": "internal_short",
+          "detected": true,
+          "delay_s": 435.7932454145642,
+          "false_alarms": 0,
+          "normal_hours": 0.08333333333333333
+        },
+        {
+          "session": 86,
+          "fault_kind": "insulation_fault",
+          "detected": true,
+          "delay_s": 23.406448787762827,
+          "false_alarms": 0,
+          "normal_hours": 0.06527777777777778
+        },
+        {
+          "session": 87,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 88,
+          "fault_kind": "internal_short",
+          "detected": false,
+          "delay_s": null,
+          "false_alarms": 1,
+          "normal_hours": 0.1125
+        },
+        {
+          "session": 89,
+          "fault_kind": "voltage_sensor_drift",
+          "detected": true,
+          "delay_s": 250.20483185265323,
+          "false_alarms": 0,
+          "normal_hours": 0.1986111111111111
+        },
+        {
+          "session": 90,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 91,
+          "fault_kind": "internal_short",
+          "detected": false,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.11527777777777778
+        },
+        {
+          "session": 92,
+          "fault_kind": "insulation_fault",
+          "detected": true,
+          "delay_s": 21.440977490001956,
+          "false_alarms": 0,
+          "normal_hours": 0.19027777777777777
+        },
+        {
+          "session": 93,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 94,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 95,
+          "fault_kind": "cooling_fault",
+          "detected": true,
+          "delay_s": 20.880283182352514,
+          "false_alarms": 0,
+          "normal_hours": 0.19583333333333333
+        },
+        {
+          "session": 96,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 97,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 98,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 99,
+          "fault_kind": "contact_resistance",
+          "detected": true,
+          "delay_s": 8.2844417047761,
+          "false_alarms": 0,
+          "normal_hours": 0.125
+        },
+        {
+          "session": 100,
+          "fault_kind": "contact_resistance",
+          "detected": true,
+          "delay_s": 7.462767793252397,
+          "false_alarms": 0,
+          "normal_hours": 0.06111111111111111
+        },
+        {
+          "session": 101,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 102,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 103,
+          "fault_kind": "insulation_fault",
+          "detected": true,
+          "delay_s": 35.245267829414274,
+          "false_alarms": 0,
+          "normal_hours": 0.15694444444444444
+        },
+        {
+          "session": 104,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 105,
+          "fault_kind": "voltage_sensor_drift",
+          "detected": true,
+          "delay_s": 184.7129196732618,
+          "false_alarms": 0,
+          "normal_hours": 0.09027777777777778
+        },
+        {
+          "session": 106,
+          "fault_kind": "internal_short",
+          "detected": false,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.1625
+        },
+        {
+          "session": 107,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 6,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 108,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 109,
+          "fault_kind": "contact_resistance",
+          "detected": true,
+          "delay_s": 10.504390916301077,
+          "false_alarms": 0,
+          "normal_hours": 0.16111111111111112
+        },
+        {
+          "session": 110,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 111,
+          "fault_kind": "stuck_voltage_sensor",
+          "detected": true,
+          "delay_s": 11.74537257634438,
+          "false_alarms": 0,
+          "normal_hours": 0.13055555555555556
+        },
+        {
+          "session": 112,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 113,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 114,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 115,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 0,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 116,
+          "fault_kind": null,
+          "detected": null,
+          "delay_s": null,
+          "false_alarms": 1,
+          "normal_hours": 0.2833333333333333
+        },
+        {
+          "session": 117,
+          "fault_kind": "cooling_fault",
+          "detected": true,
+          "delay_s": 88.51027196220184,
+          "false_alarms": 1,
+          "normal_hours": 0.16111111111111112
+        },
+        {
+          "session": 118,
+          "fault_kind": "contact_resistance",
+          "detected": true,
+          "delay_s": 35.8505425923413,
+          "false_alarms": 0,
+          "normal_hours": 0.14027777777777778
+        },
+        {
+          "session": 119,
+          "fault_kind": "stuck_voltage_sensor",
+          "detected": true,
+          "delay_s": 11.709230111834358,
+          "false_alarms": 0,
+          "normal_hours": 0.10555555555555556
+        }
+      ],
+      "operating_curve": [
+        {
+          "threshold_factor": 0.1,
+          "detection_rate": 0.875,
+          "false_alarms_per_hour": 660.914301691598
+        },
+        {
+          "threshold_factor": 0.11244372275696025,
+          "detection_rate": 0.8333333333333334,
+          "false_alarms_per_hour": 585.6228156018454
+        },
+        {
+          "threshold_factor": 0.12643590787444142,
+          "detection_rate": 0.8333333333333334,
+          "false_alarms_per_hour": 524.0206906193206
+        },
+        {
+          "threshold_factor": 0.14216924171558257,
+          "detection_rate": 0.7916666666666666,
+          "false_alarms_per_hour": 459.19753949391867
+        },
+        {
+          "threshold_factor": 0.15986038800034236,
+          "detection_rate": 0.7916666666666666,
+          "false_alarms_per_hour": 402.4269537257095
+        },
+        {
+          "threshold_factor": 0.17975297148130592,
+          "detection_rate": 0.7916666666666666,
+          "false_alarms_per_hour": 347.46819516286877
+        },
+        {
+          "threshold_factor": 0.20212093289983746,
+          "detection_rate": 0.7916666666666666,
+          "false_alarms_per_hour": 304.2863134349224
+        },
+        {
+          "threshold_factor": 0.2272723014236749,
+          "detection_rate": 0.7916666666666666,
+          "false_alarms_per_hour": 265.33202851950233
+        },
+        {
+          "threshold_factor": 0.2555534365162,
+          "detection_rate": 0.7916666666666666,
+          "false_alarms_per_hour": 229.90074094785405
+        },
+        {
+          "threshold_factor": 0.28735379765216046,
+          "detection_rate": 0.7916666666666666,
+          "false_alarms_per_hour": 188.63134349224103
+        },
+        {
+          "threshold_factor": 0.3231113075635918,
+          "detection_rate": 0.7916666666666666,
+          "false_alarms_per_hour": 151.18691458129456
+        },
+        {
+          "threshold_factor": 0.36331838287319435,
+          "detection_rate": 0.8333333333333334,
+          "false_alarms_per_hour": 109.91751712568154
+        },
+        {
+          "threshold_factor": 0.408528715163006,
+          "detection_rate": 0.8333333333333334,
+          "false_alarms_per_hour": 75.29148608975255
+        },
+        {
+          "threshold_factor": 0.45936489586046236,
+          "detection_rate": 0.875,
+          "false_alarms_per_hour": 45.49699426813925
+        },
+        {
+          "threshold_factor": 0.5165269899441374,
+          "detection_rate": 0.875,
+          "false_alarms_per_hour": 28.183978750174752
+        },
+        {
+          "threshold_factor": 0.5808021765376579,
+          "detection_rate": 0.875,
+          "false_alarms_per_hour": 17.21235845099958
+        },
+        {
+          "threshold_factor": 0.6530755891523948,
+          "detection_rate": 0.875,
+          "false_alarms_per_hour": 10.770306165245351
+        },
+        {
+          "threshold_factor": 0.7343425048599037,
+          "detection_rate": 0.875,
+          "false_alarms_per_hour": 7.347965888438417
+        },
+        {
+          "threshold_factor": 0.8257220502511875,
+          "detection_rate": 0.875,
+          "false_alarms_per_hour": 4.227596812526213
+        },
+        {
+          "threshold_factor": 0.9284726129275331,
+          "detection_rate": 0.875,
+          "false_alarms_per_hour": 2.415769607157836
+        },
+        {
+          "threshold_factor": 1.0,
+          "detection_rate": 0.875,
+          "false_alarms_per_hour": 1.811827205368377
+        },
+        {
+          "threshold_factor": 1.04400917075454,
+          "detection_rate": 0.875,
+          "false_alarms_per_hour": 1.3085418705438279
+        },
+        {
+          "threshold_factor": 1.1739227775204752,
+          "detection_rate": 0.875,
+          "false_alarms_per_hour": 0.5032853348245492
+        },
+        {
+          "threshold_factor": 1.3200024733359301,
+          "detection_rate": 0.875,
+          "false_alarms_per_hour": 0.20131413392981967
+        },
+        {
+          "threshold_factor": 1.4842599215028713,
+          "detection_rate": 0.875,
+          "false_alarms_per_hour": 0.20131413392981967
+        },
+        {
+          "threshold_factor": 1.668957111127365,
+          "detection_rate": 0.8333333333333334,
+          "false_alarms_per_hour": 0.0
+        },
+        {
+          "threshold_factor": 1.876637506968627,
+          "detection_rate": 0.8333333333333334,
+          "false_alarms_per_hour": 0.0
+        },
+        {
+          "threshold_factor": 2.1101610754889344,
+          "detection_rate": 0.8333333333333334,
+          "false_alarms_per_hour": 0.0
+        },
+        {
+          "threshold_factor": 2.3727436694480675,
+          "detection_rate": 0.8333333333333334,
+          "false_alarms_per_hour": 0.0
+        },
+        {
+          "threshold_factor": 2.66800131340751,
+          "detection_rate": 0.7916666666666666,
+          "false_alarms_per_hour": 0.0
+        },
+        {
+          "threshold_factor": 3.0,
+          "detection_rate": 0.7916666666666666,
+          "false_alarms_per_hour": 0.0
+        }
+      ],
+      "seconds": 148.0,
+      "train_loss": {
+        "cell": [
+          0.836894451268514,
+          0.8075319576263428,
+          0.8065389362017313,
+          0.7873267344792684,
+          0.7273767084121704,
+          0.6856563080787659
+        ],
+        "temp": [
+          0.6960456889439253,
+          0.5010640321214215,
+          0.48887663287534694,
+          0.4623777583273927,
+          0.3465921549625646,
+          0.2944626240039443
+        ],
+        "iso": [
+          1.0103933382657617,
+          0.9835636323573542,
+          0.9285515285784902,
+          0.8553065988752577,
+          0.791742213021696,
+          0.7821692469852423
+        ]
+      }
+    }
+  },
+  "data_quality": {
+    "cell_voltage": {
+      "found": {
+        "duplicate_rows": 4299,
+        "invalid_codes": 27343,
+        "out_of_range": 0,
+        "nan_values": 13817
+      },
+      "injected": {
+        "duplicate_rows": 4299,
+        "invalid_codes": 27343,
+        "nan_values": 13817,
+        "dropped_rows": 6990
+      }
+    },
+    "current": {
+      "found": {
+        "duplicate_rows": 4230,
+        "invalid_codes": 0,
+        "out_of_range": 0,
+        "nan_values": 148
+      },
+      "injected": {
+        "duplicate_rows": 4230,
+        "invalid_codes": 0,
+        "nan_values": 148,
+        "dropped_rows": 3992
+      }
+    },
+    "temperature": {
+      "found": {
+        "duplicate_rows": 473,
+        "invalid_codes": 0,
+        "out_of_range": 1710,
+        "nan_values": 313
+      },
+      "injected": {
+        "duplicate_rows": 473,
+        "invalid_codes": 1710,
+        "nan_values": 313,
+        "dropped_rows": 152
+      }
+    }
+  }
+}
